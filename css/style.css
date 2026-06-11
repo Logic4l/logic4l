@@ -1,0 +1,386 @@
+/* ------------[Start Variables]------------ */
+:root {
+    --mainColor: #161617;
+    --fontColor: #a6ff0099;
+    --navColor: #2a2a2a;
+    --secBgColor: #252525;
+    --secBorderCol: #6d6565;
+    --progressBar: green;
+    --borderType: dashed;
+    --iconcolor: #930000;
+}
+/* ------------[End Variables]------------ */
+
+
+/* ------------[Start Global Rules]------------ */
+
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: "Anonymous Pro", monospace;
+    font-size: 1.1em;
+    background-color: var(--mainColor);
+    color: var(--fontColor);
+
+}
+
+
+
+
+/* ------------[End Global Rules]------------ */
+
+
+.siteBox {
+    width: 100%;
+    padding: 50px;
+}
+
+
+/* Start Header */
+
+/* to make all the site the same width */
+.header, .home, .about, .skills, .contact, .footer {
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.header *{
+    margin: 0;
+    padding: 0;
+}
+
+.header .title-block-header {
+    background-color: var(--navColor);
+    width: 100%;
+    padding: 5px;
+    border: 1px var(--borderType) var(--fontColor);
+}
+
+.header .title-block-header h1 {
+    text-align: center;
+}
+
+
+.header .nav {
+    background-color: var(--navColor);
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin-top: 20px;
+    border: 1px var(--borderType) var(--fontColor);
+    
+}
+
+.header .nav span {
+    color: white;
+}
+
+.header .nav .links ul {
+    list-style: none;
+}
+
+.header .nav .links ul li {
+    display: inline-block;
+    margin-left: 5px;
+}
+
+.header .nav .links ul a {
+    font-weight: bold;
+    color: var(--fontColor);
+    transition: 0.3s;
+}
+
+.header .nav .links ul a:hover {
+    letter-spacing: 0.4px;
+}
+
+.header .nav .links li:first-child a {
+    color: white;
+    text-transform: uppercase;
+}
+/* End Header */
+
+
+
+/* Start Section */
+
+.home {
+    background-color: var(--secBgColor);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+    border: 1px var(--borderType) #6d6565;
+}
+
+.home .text h1, .home .text p {
+    margin: 0;
+    color: #dadada;
+}
+
+.home .text p {
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-top: 10px;
+    color: #9e9999;
+}
+
+
+.home img {
+    width: 300px;
+    outline: 3px groove var(--fontColor);
+    box-shadow: 3px 3px 10px var(--fontColor);
+}
+
+/* End Section */
+
+
+
+/* Start About */
+
+.about {
+    background-color: var(--secBgColor);
+    padding: 10px;
+}
+
+.title h2, .title p {
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.title {
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3px 10px;
+    border: 1px var(--borderType) var(--secBorderCol);
+}
+
+.title i {
+    font-size: 1.4rem;
+    filter:drop-shadow( 0px 0px 10px red);
+
+    color: var(--iconcolor);
+}
+
+.about p {
+    margin-top: 20px;
+    padding: 10px;
+    color: #9e9999;
+    text-transform: capitalize;
+}
+
+/* End About  */
+
+
+
+/* Start Skills */
+
+.skills {
+    background-color: var(--secBgColor);
+    padding: 10px;
+}
+
+.skills p {
+    font-weight: bold;
+    font-size: 1.4rem;
+    padding: 10px;
+    color: #ccc;
+}
+
+.skills .container {
+    background-color: #1d1d1d;
+    width: 100%;
+    border: 1px solid var(--secBorderCol);
+}
+.skills .html-skills {
+    background-color: var(--progressBar);
+    width: 90%;
+    text-align: right;
+    padding-right: 20px;
+    color: #ccc;
+    font-weight: bold;
+}
+.skills .css-skills {
+    background-color: var(--progressBar);
+    width: 70%;
+    text-align: right;
+    padding-right: 20px;
+    color: #ccc;
+    font-weight: bold;
+}
+.skills .cpp-skills {
+    background-color: var(--progressBar);
+    width: 60%;
+    text-align: right;
+    padding-right: 20px;
+    color: #ccc;
+    font-weight: bold;
+}
+.skills .linux-skills {
+    background-color: var(--progressBar);
+    width: 70%;
+    text-align: right;
+    padding-right: 20px;
+    color: #ccc;
+    font-weight: bold;
+}
+.skills .network-skills {
+    background-color: var(--progressBar);
+    width: 30%;
+    text-align: right;
+    padding-right: 20px;
+    color: #ccc;
+    font-weight: bold;
+}
+.skills .git-skills {
+    background-color: var(--progressBar);
+    width: 90%;
+    text-align: right;
+    padding-right: 20px;
+    color: #ccc;
+    font-weight: bold;
+}
+
+
+.skills .cpp-skills, .git-skills , .html-skills, .linux-skills, .network-skills, .css-skills {
+    filter:drop-shadow( 0px 0px 10px var(--fontColor));
+}
+
+/* End Skills */
+
+
+
+
+/* Start Contact */
+
+.contact {
+    background-color: var(--navColor);
+    padding: 10px;
+}
+
+.contact .send-me {
+    padding: 20px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.contact .send-me i {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: var(--fontColor);
+}
+
+.contact .send-me a {
+    color: var(--fontColor);
+    font-weight: bold;
+    display: block;
+    filter: drop-shadow(3px 3px 10px var(--fontColor));
+}
+
+/* End Contact */
+
+
+/* Start Footer */
+.footer {
+    background-color: var(--secBgColor);
+    border: 1px var(--borderType) var(--secBorderCol);
+}
+
+.footer .foot-text {
+    width: 100%;
+    text-align: center;
+}
+
+.footer .foot-text p {
+    display: inline-block;
+    text-transform: uppercase;
+    color: white;
+}
+
+/* End Footer */
+
+
+
+/* Media Query Large Screen */
+
+@media (max-width: 2000px) {
+
+.siteBox {
+    padding: 10px;
+}
+
+ .header, .home, .about, .skills, .contact, .footer {
+    width: 70%;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.skills .container {
+    width: 100%;
+}
+
+}
+
+
+
+
+/* Media Query Small Screen */
+@media (max-width: 1000px) {
+
+.siteBox {
+    padding: 10px;
+}
+
+.header, .home, .about, .skills, .contact, .footer {
+    width: 100%;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    font-size: 16px;
+}
+
+
+.header .nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+}
+
+.home .text h1 , .home .text p {
+    text-align: center;
+}
+
+
+.home  img {
+    width: 200px;
+    margin-top: 30px;
+}
+
+.skills .container {
+    width: 100%;
+}
+
+.skills p {
+    font-size: 20px;
+}
+
+}
